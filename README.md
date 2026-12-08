@@ -1,4 +1,4 @@
-# Invitación XV años – María Alejandra (v2)
+# Invitación XV años – Jesús Daniel (v2)
 
 - `index.html`: la invitación (versión 2).
 - `img/`: fotos recortadas (`foto1.webp` … `foto7.webp`) y la bola de espejo (`bola.webp`).
