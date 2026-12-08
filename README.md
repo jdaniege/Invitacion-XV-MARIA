@@ -1,24 +1,15 @@
-# Invitación XV años – María Alejandra
+# Invitación XV años – María Alejandra (v2)
 
-Dos archivos: `index.html` (la invitación completa, con fotos incluidas) y `og-image.jpg` (la imagen que aparece al compartir el enlace por WhatsApp).
-
-## Publicar en GitHub Pages
-1. Crea un repositorio nuevo en github.com (botón **New**). Usa un nombre difícil de adivinar, p. ej. `xv-ma-7k2q9`. Déjalo **Public** (Pages gratis lo requiere).
-2. **Add file → Upload files**: sube `index.html` y `og-image.jpg` a la raíz y haz *Commit*.
-3. **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main`, carpeta `/(root)` → *Save*.
-4. En 1–2 minutos tu invitación estará en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
-
-## Vista previa al compartir (WhatsApp)
-Abre `index.html` y busca esta línea cerca del inicio:
-`<meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/og-image.jpg">`
-Reemplaza `TU-USUARIO` y `TU-REPOSITORIO` por los tuyos y vuelve a subir el archivo. (WhatsApp guarda la vista previa en caché; si cambias algo, prueba con el enlace seguido de `?v=2`.)
+- `index.html`: la invitación (versión 2).
+- `img/`: fotos recortadas (`foto1.webp` … `foto7.webp`) y la bola de espejo (`bola.webp`).
+- `musica.mp3`: la canción que suena al abrir el sobre.
+- `og-image.jpg`: la imagen que aparece al compartir el enlace por WhatsApp.
+- `v1/`: la versión original.
 
 ## Qué editar
-- **Fecha/hora y cuenta regresiva:** busca `2026-11-28T19:00:00-05:00` (el `-05:00` es hora de Colombia).
-- **Lugar:** busca `Finca Villa Aura`.
-- **Mapa:** busca `maps.google.com/maps?q=`. Si el mapa no cargara, en Google Maps usa *Compartir → Incorporar un mapa* y pega el `src` del iframe que te da.
-- **Enlace al tocar el mapa:** `https://maps.app.goo.gl/rDXEJn4y9imBEERLA` (en iPhone abre Apple Maps automáticamente).
-- **Vestimenta y confirmación:** busca `Código de vestimenta` y `20 de noviembre`.
+- **Lugar y fecha:** al final de `index.html`, en el bloque `LUGAR Y FECHA`, cambia `nombre`, `ciudad`, `lat`, `lng` e `INICIO`. El nombre visible del salón también está en el texto (busca `Salón Los Almendros`).
+- **Fotos:** reemplaza los archivos de `img/` con el mismo nombre.
+- **Vestimenta y regalo:** busca `Código de vestimenta` y `Lluvia de sobres`.
 
 ## Privacidad
-Con GitHub Pages gratis, el repositorio y la página son públicos: cualquiera con el enlace verá el nombre, las fotos y el lugar. La página trae `noindex` para que Google no la liste, pero no es privada. Comparte el enlace solo con los invitados.
+Con GitHub Pages gratis, el repositorio y la página son públicos. La página trae `noindex` para que Google no la liste, pero cualquiera con el enlace la puede ver.
