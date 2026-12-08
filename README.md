@@ -1,4 +1,4 @@
-# Invitación XV años – Jesús Daniel (v2)
+# Invitación 7 años – José Andrés (v2)
 
 - `index.html`: la invitación (versión 2).
 - `img/`: fotos recortadas (`foto1.webp` … `foto7.webp`) y la bola de espejo (`bola.webp`).
